@@ -1,1 +1,1 @@
-test
+All screenshots can be opened in a new window to view a larger version.
