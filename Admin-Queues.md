@@ -46,5 +46,3 @@ This page allows one to view all the files added to the queue system, their asso
 **Total runtime:** The total runtime (for all steps) for this queue entry.
 
 **RUN TIME**: This section shows the run-times for individual steps. Do not add a "Run time" here. It will be added automatically.
-
-**Description:** The description for the enzyme. This is optional.
