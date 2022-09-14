@@ -5,3 +5,13 @@ The label configuration page allows one to view the individual isobaric reagents
 
 Click on an existing label to edit it or use the "ADD LABEL" button (top right) to add a new one.
 
+## Adding/Editing a Label
+![website_admin_labels_edit](https://user-images.githubusercontent.com/23535425/190229603-c769c230-bb30-46bd-94b5-9a6387fdb5ad.png)
+
+### Description of Fields
+
+**Reagent**: The associated reagent for this label. Use the "Reagents" admin page to add one.
+
+**Name:** The name of the label.
+
+**Description:** The description for the label. This is optional.
