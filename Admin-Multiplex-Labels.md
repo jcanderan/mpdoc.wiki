@@ -16,7 +16,7 @@ Click on an existing enzyme to edit it or use the "ADD MULTIPLEX LABEL" button (
 
 **Reagent:** The name of the associated reagent. Visit the "Reagent" page to add a reagent. Note that once a reagent is selected, the drop down boxes for the "LABEL CHOICES" will auto-populate so one can only select label choices (e.g. TMT_126) associated with that reagent.
 
-**Label:** The name of the label that is associated with the selected reagent.
+**Label:** The name of the label that is associated with the selected reagent. Follow the format shown (e.g., TMT_126) if adding other TMT reagents.
 
 **Phenotype:** The phenotype associated with that label in the project.
 
