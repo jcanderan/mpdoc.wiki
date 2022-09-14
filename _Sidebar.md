@@ -1,5 +1,5 @@
 Installation
-
+***
 [Admin Website](https://github.com/jcanderan/mpdoc/wiki/Admin-Website)
 * [Enzymes](https://github.com/jcanderan/mpdoc/wiki/Admin-Enzymes)
 * [Labels](https://github.com/jcanderan/mpdoc/wiki/Admin-Labels)
@@ -12,7 +12,5 @@ Installation
 * [Samples](https://github.com/jcanderan/mpdoc/wiki/Admin-Samples)
 * [Search settings](https://github.com/jcanderan/mpdoc/wiki/Admin-Search-Settings)
 * [Settings](https://github.com/jcanderan/mpdoc/wiki/Admin-Settings)
-
 ***
-
 Results Website
