@@ -11,4 +11,5 @@ Note that it is possible to use multiple enzymes in a project.
 ### Description of Fields
 
 **Name:** The name of the enzyme. This must match what is supported in SearchGUI, but many of the most commonly used enzymes are already included.
+
 **Description:** The description for the enzyme. This is optional.
