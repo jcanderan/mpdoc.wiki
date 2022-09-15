@@ -1,4 +1,4 @@
-### Requirements:
+### Requirements
 
 * Linux-like system (software has been tested on Ubuntu 20.04 but should work on any Linux distribution and could probably be ported to any other system supported by Django)
 
