@@ -18,7 +18,17 @@
 
 * .NET (5.0) - this is required for some search engines (MetaMorpheus) is not a specific requirement to run MetaProD unless using those search engines
 
+* Java (tested with openjdk 11.0.16 but Java 9+ should be supported)
+
 ## Installation Instructions
+
+### Python Instructions
+
+The Python tested is 3.8.10 but other Python3 versions should work.
+
+To install the required packages, the following command should be run inside the MetaProD directory.
+
+`pip3 install -r requirements.txt`
 
 ### .NET (5.0) Instructions
 
@@ -30,3 +40,30 @@
 
 ![image](https://user-images.githubusercontent.com/23535425/190453186-4ccabc0d-914a-4244-af0f-9edaf655a5e8.png)
 
+### Installing MetaProD, SearchGUI, PeptideShaker, and Reporter
+
+Once Python3, Java, MySQL, R, and .NET have been installed, the following steps should be performed:
+
+1. Create a main directory for the installation. For example, this might be /home/metaprod/install
+
+2. Download MetaProD into that directory using the following command: `git clone https://github.com/jcanderan/MetaProD.git MetaProD`
+
+3. Within the main directory, create the "software" subdirectory. For example, create /home/metaprod/install/software
+
+4. Download SearchGUI, PeptideShaker, and Reporter into that directory and extract them. 
+
+5. Create a data folder in which all project MS files and output will be stored. For example, this might be /home/metaprod/data but can be any directory accessible by the user running MetaProD. 
+
+6. See the [Running](https://github.com/jcanderan/mpdoc/wiki/Running-MetaProD) documentation for information about how to run MetaProD once installed. 
+
+## Notes about software
+
+### Java notes
+
+SearchGUI/PeptideShaker/Reporter require at least Java 9 but any version of Java 9 or later should work. The software has been tested using openjdk 11.0.16.
+
+### MyriMatch note
+
+MyriMatch (not selected by default) may give an error on Linux systems. The error will be similar to the following: `locale::facet::_S_create_c_locale name not valid`
+
+To fix the error, run the following command: `export LC_ALL=C` or add to .bash_profile
