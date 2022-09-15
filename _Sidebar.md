@@ -1,5 +1,7 @@
 [Installation](https://github.com/jcanderan/mpdoc/wiki/Installation-Overview)
 
+[Running MetaProD](https://github.com/jcanderan/mpdoc/wiki/Running-MetaProD)
+
 [Available Commands](https://github.com/jcanderan/mpdoc/wiki/Available-Commands)
 ***
 [Admin Website](https://github.com/jcanderan/mpdoc/wiki/Admin-Website)
