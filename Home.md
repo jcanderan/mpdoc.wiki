@@ -6,7 +6,7 @@ Available documentation:
 
 [Installation](https://github.com/jcanderan/mpdoc/wiki/Installation-Overview) - includes a walkthrough on how to install MetaProD.
 
-[Running]() - includes instructions on how to run the two different examples available in MetaProD (example and example2).
+[Running](https://github.com/jcanderan/mpdoc/wiki/Running-MetaProD) - includes instructions on how to run the two different examples available in MetaProD (example and example2).
 
 [Admin Website](https://github.com/jcanderan/mpdoc/wiki/Admin-Website) - includes instructions on how to use the Admin Website. Documentation is available for the sub-pages on the admin website.
 
