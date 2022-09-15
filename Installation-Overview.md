@@ -2,7 +2,7 @@
 
 * Linux-like system (software has been tested on Ubuntu 20.04 but should work on any Linux distribution and could probably be ported to any other system supported by Django)
 
-* MySQL/MariaDB (SQLite3 and PostgreSQL and others will work, but will require changing metaprod/settings.py to support it. See [Django documentation](https://docs.djangoproject.com/en/4.1/ref/databases/) on how to change SQL servers.
+* MySQL/MariaDB (SQLite3 and PostgreSQL and others will work, but will require changing metaprod/settings.py to support it. 
 
 * Python3 (tested with 3.8.10)
 
@@ -57,6 +57,11 @@ Once Python3, Java, MySQL, R, and .NET have been installed, the following steps 
 6. See the [Running](https://github.com/jcanderan/mpdoc/wiki/Running-MetaProD) documentation for information about how to run MetaProD once installed. 
 
 ## Notes about software
+
+### SQL Notes
+Many version of SQL are supported by Django and therefore by MetaProD but MySQL is supported by default. However, the software has been tested using SQLite3 and MySQL. It should be noted that SQLite3 will likely not work in HPC situations.
+
+For information about how to change the database software used, please consult the [Django documentation](https://docs.djangoproject.com/en/4.1/ref/databases/).
 
 ### Java notes
 
