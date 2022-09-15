@@ -62,3 +62,9 @@ Django includes many commands. A full list of commands can be obtained by runnin
 **Usage:** `python3 manage.py runserver ip_address:port`
 
 **Example:** `python3 manage.py runserver 10.0.0.10:8080`
+
+## python3 manage.py flush
+
+**Function:** Wipes the database. This will wipe all entries in the queue, settings, results, etc. so it should be used very carefully.
+
+**Example:** `python3 manage.py flush`
