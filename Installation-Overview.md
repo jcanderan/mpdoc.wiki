@@ -8,7 +8,7 @@
 
 * Python3 packages (see notes below)
 
-* R (tested with version 4.2.0) (see notes below))
+* R (tested with version 4.2.0) (see notes below)
 
 * SearchGUI (tested with 4.1.16. Note that as of writing this, 4.1.17 will not work).
 
