@@ -50,11 +50,35 @@ Once Python3, Java, MySQL, R, and .NET have been installed, the following steps 
 
 3. Within the main directory, create the "software" subdirectory. For example, create /home/metaprod/install/software
 
-4. Download SearchGUI, PeptideShaker, and Reporter into that directory and extract them. 
+4. Download SearchGUI, PeptideShaker, and Reporter into the software directory and extract them. 
 
 5. Create a data folder in which all project MS files and output will be stored. For example, this might be /home/metaprod/data but can be any directory accessible by the user running MetaProD. 
 
-6. See the [Running](https://github.com/jcanderan/mpdoc/wiki/Running-MetaProD) documentation for information about how to run MetaProD once installed. 
+### Configuring the Database
+
+An SQL database must be created and MetaProD must have access to this database. It is recommended that a unique user/password is created for MetaProD.
+
+Inside the MetaProD folder (downloaded from GitHub), edit the file metaprod/settings.py
+
+This is where you will specify the database name, username, and password along with the IP you use to bind to the webserver.
+
+The following settings must be changed:
+
+`ALLOWED_HOSTS = ["10.0.0.10"]` change 10.0.0.10 to the IP of the system running the webserver.
+
+`'NAME': 'database',` change database to the name of the database assigned to MetaProD.
+
+`'USER': 'username',` change username to the user that has access to the database assigned above
+
+`'PASSWORD': 'password',` change password to the password for the user above
+
+`'HOST': 'localhost',` change localhost if the database server is not on the same server
+
+`'PORT': '3306',` change 3306 if the database server is on a different port
+
+### Running MetaProD
+
+See the [Running](https://github.com/jcanderan/mpdoc/wiki/Running-MetaProD) documentation for information about how to run MetaProD once installed. 
 
 ## Notes about software
 
@@ -67,7 +91,8 @@ For information about how to change the database software used, please consult t
 
 SearchGUI/PeptideShaker/Reporter require at least Java 9 but any version of Java 9 or later should work. The software has been tested using openjdk 11.0.16.
 
-JDK version 11 can be downloaded from [the Oracle website](https://www.oracle.com/java/technologies/javase/jdk11-archive-downloads.html)
+JDK version 11 can be downloaded from [the Oracle website](https://www.oracle.com/java/technologies/javase/jdk11-archive-downloads.html).
+
 ### R notes
 
 Version 4.2.0 of R has been tested but others should work.
