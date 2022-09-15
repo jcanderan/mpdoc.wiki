@@ -2,7 +2,7 @@
 
 * Linux-like system (software has been tested on Ubuntu 20.04 but should work on any Linux distribution and could probably be ported to any other system supported by Django)
 
-* MySQL/MariaDB (SQLite3 and PostgreSQL and others will work. See notes below.)
+* MySQL/MariaDB (tested with MariaDB 10.3.34) (SQLite3 and PostgreSQL and others will work. See notes below.)
 
 * Python3 (tested with 3.8.10)
 
