@@ -2,13 +2,13 @@
 
 * Linux-like system (software has been tested on Ubuntu 20.04 but should work on any Linux distribution and could probably be ported to any other system supported by Django)
 
-* MySQL/MariaDB (SQLite3 and PostgreSQL and others will work, but will require changing metaprod/settings.py to support it. 
+* MySQL/MariaDB (SQLite3 and PostgreSQL and others will work. See notes below.)
 
 * Python3 (tested with 3.8.10)
 
-* Python3 packages (see requirements.txt for the full list or `pip3 -r install requirements.txt` to install the packages)
+* Python3 packages (see notes below)
 
-* R (tested with version 4.2.0) (this is only required for isobaric experiments to identify differentially expressed proteins)
+* R (tested with version 4.2.0) (see notes below))
 
 * SearchGUI (tested with 4.1.16. Note that as of writing this, 4.1.17 will not work).
 
