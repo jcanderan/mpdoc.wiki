@@ -48,11 +48,13 @@ Once Python3, Java, MySQL, R, and .NET have been installed, the following steps 
 
 3. Within the main directory, create the "software" subdirectory. For example, create /home/metaprod/install/software
 
-3. Download MetaProD into the main directory created in step 1 (not software) using the following command: `git clone https://github.com/jcanderan/MetaProD.git MetaProD`
+4. Within the main directory, create the "fasta" subdirectory. For example, create /home/metaprod/install/fasta
 
-4. Download SearchGUI, PeptideShaker, and Reporter into the software directory and extract them. 
+5. Download MetaProD into the main directory created in step 1 (not software) using the following command: `git clone https://github.com/jcanderan/MetaProD.git MetaProD`
 
-5. Create a data folder in which all project MS files and output will be stored. For example, this might be /home/metaprod/data but can be any directory accessible by the user running MetaProD. 
+6. Download SearchGUI, PeptideShaker, and Reporter into the software directory and extract them. 
+
+7. Create a data folder in which all project MS files and output will be stored. For example, this might be /home/metaprod/data but can be any directory accessible by the user running MetaProD. 
 
 ### Configuring the Database
 
