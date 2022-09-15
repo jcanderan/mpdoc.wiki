@@ -46,9 +46,9 @@ Once Python3, Java, MySQL, R, and .NET have been installed, the following steps 
 
 1. Create a main directory for the installation. For example, this might be /home/metaprod/install
 
-2. Download MetaProD into that directory using the following command: `git clone https://github.com/jcanderan/MetaProD.git MetaProD`
-
 3. Within the main directory, create the "software" subdirectory. For example, create /home/metaprod/install/software
+
+3. Download MetaProD into the main directory created in step 1 (not software) using the following command: `git clone https://github.com/jcanderan/MetaProD.git MetaProD`
 
 4. Download SearchGUI, PeptideShaker, and Reporter into the software directory and extract them. 
 
