@@ -6,9 +6,9 @@
 
 * Python3 (tested with 3.8.10)
 
-* Python3 packages (see notes below)
+* Python3 packages (See notes below.)
 
-* R (tested with version 4.2.0) (see notes below)
+* R (tested with version 4.2.0) (See notes below.)
 
 * SearchGUI (tested with 4.1.16. Note that as of writing this, 4.1.17 will not work).
 
@@ -16,9 +16,9 @@
 
 * Reporter (0.9.8)
 
-* .NET (5.0) - this is required for some search engines (MetaMorpheus) is not a specific requirement to run MetaProD unless using those search engines
+* .NET (5.0) (See notes below.)
 
-* Java (tested with openjdk 11.0.16 but Java 9+ should be supported)
+* Java (tested with openjdk 11.0.16 but Java 9+ should be supported. See notes below.)
 
 ## Installation Instructions
 
