@@ -1,4 +1,4 @@
-Installation
+[Installation](https://github.com/jcanderan/mpdoc/wiki/Installation-Overview)
 ***
 [Admin Website](https://github.com/jcanderan/mpdoc/wiki/Admin-Website)
 * [Enzymes](https://github.com/jcanderan/mpdoc/wiki/Admin-Enzymes)
