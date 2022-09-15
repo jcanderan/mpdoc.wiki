@@ -17,3 +17,11 @@ Note that example is the name of a project.
 **Usage:** ./update_queue project_name
 
 **Example:** ./update_queue example
+
+## check_status
+
+**Function:** This checks the status for all the files in a particular project and prints the result.
+
+**Usage:** ./check_status project_name
+
+**Example:** ./check_status example
