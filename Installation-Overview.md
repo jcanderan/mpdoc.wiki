@@ -6,7 +6,7 @@
 
 * Python3 (tested with 3.8.10)
 
-* Python3 packages (See notes below.)
+* Python3 packages (See installation instructions below.)
 
 * R (tested with version 4.2.0) (See notes below.)
 
@@ -14,7 +14,7 @@
 
 * PeptideShaker (tested with 2.2.9)
 
-* Reporter (0.9.8)
+* Reporter (tested with 0.9.8)
 
 * .NET (5.0) (See notes below.)
 
@@ -32,7 +32,7 @@ To install the required packages, the following command should be run inside the
 
 ### .NET (5.0) Instructions
 
-.NET (5.0) is only required for MetaMorpheus
+.NET (5.0) is required for MetaMorpheus
 
 [Download Link](https://download.visualstudio.microsoft.com/download/pr/904da7d0-ff02-49db-bd6b-5ea615cbdfc5/966690e36643662dcc65e3ca2423041e/dotnet-sdk-5.0.408-linux-x64.tar.gz)
 
@@ -67,8 +67,20 @@ For information about how to change the database software used, please consult t
 
 SearchGUI/PeptideShaker/Reporter require at least Java 9 but any version of Java 9 or later should work. The software has been tested using openjdk 11.0.16.
 
+JDK version 11 can be downloaded from [the Oracle website](https://www.oracle.com/java/technologies/javase/jdk11-archive-downloads.html)
+### R notes
+
+Version 4.2.0 of R has been tested but others should work.
+
+PEMM is not available on CRAN but we have included it in our software package file as well as an independent download. It should be placed into the software folder as with SearchGUI/PeptideShaker/Reporter.
+
+### SearchGUI/PeptideShaker/Reporter notes
+
+These software packages are developed and maintain by another party and therefore occasionally may have their own bugs, issues, and new versions may cause MetaProD to not work. 
+
 ### MyriMatch note
 
 MyriMatch (not selected by default) may give an error on Linux systems. The error will be similar to the following: `locale::facet::_S_create_c_locale name not valid`
 
 To fix the error, run the following command: `export LC_ALL=C` or add to .bash_profile
+
