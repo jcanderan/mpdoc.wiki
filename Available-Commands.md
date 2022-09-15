@@ -30,7 +30,7 @@ Note that example is the name of a project.
 
 # Commands included as part of Django:
 
-Django includes many commands. A full list of commands can be obtained by running: python3 manage.py. See the Django documentation (_python3 manage.py help subcommand_ for information about most of these commands but we have included information about some more commonly-used ones.
+Django includes many commands. A full list of commands can be obtained by running: _python3 manage.py_. See the Django documentation (_python3 manage.py help subcommand_ for information about most of these commands but we have included information about some more commonly-used ones.
 
 ## python3 manage.py createsuperuser
 
