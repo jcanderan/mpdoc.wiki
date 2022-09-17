@@ -17,4 +17,4 @@
 * [Search settings](https://github.com/jcanderan/mpdoc/wiki/Admin-Search-Settings)
 * [Settings](https://github.com/jcanderan/mpdoc/wiki/Admin-Settings)
 ***
-Results Website
+[Results Website](https://github.com/jcanderan/mpdoc/wiki/Results-Overview)
