@@ -4,6 +4,8 @@ The Proteins website includes the individual protein results for a project.
 
 Filters at the top allow one to filter the protein results by filename for that project or to include only the Profile or Proteome results (or both).
 
+The "Export TSV" link near the top allows one to download a TSV with the results (may take a while to generate).
+
 Included information:
 * Accession with a link to the Uniprot website
 * Gene with a link to filter results to only include that gene
