@@ -4,7 +4,7 @@ The Summary webpage shows a summary about the project.
 
 Included information:
 * Runtimes for the individual steps in the pipeline (includes the run-times for both the profiling and full-proteome steps).
-* # of Proteins, # of Peptides, and # of PSMs per file for both the profiling and full-proteome steps.
+* \# of Proteins, # of Peptides, and # of PSMs per file for both the profiling and full-proteome steps.
 * Top 10 Species by NSAF and PSM count for Profiling
 * Top 10 Species by NSAF and PSM count for Full-Proteome
 
