@@ -68,5 +68,5 @@ As above, once the queue is updated, the files can again be run using `./run_que
 
 Once files have completed the full-proteome search, `./update_queue project_name` will update the final NSAF values, mark the files as completed, and clean up any temporary files.
 
-### Analyze Results
+### Analyzing Results
 For multiplexed projects (as configured in the search settings), `./analyze_results project_name` will attempt to run PEMM and DEqMS (if also configured in the search settings) to determine the differentially expressed proteins for a project. Upon successful completion of the script, the results will available on the results webpage and as files within the "Results" folder within the data folder for a project.
