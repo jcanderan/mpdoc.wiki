@@ -4,6 +4,8 @@ The Peptides webpage includes information about the peptide identifications for 
 
 Filters at the top of the page allow one to filter by filename in the project or by the Profile, Proteome results (or both).
 
+The "Export TSV" link near the top allows one to download a TSV with the results (may take a while to generate).
+
 Included information:
 * Accession - Uniprot accession the peptide is inferred to be associated with and a link to the Uniprot website
 * Sequence - Sequence for the peptide
