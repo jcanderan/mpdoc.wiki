@@ -18,8 +18,8 @@
 * [Settings](https://github.com/jcanderan/mpdoc/wiki/Admin-Settings)
 ***
 [Results Website](https://github.com/jcanderan/mpdoc/wiki/Results-Overview)
-* [Summary]()
-* [Files]()
+* [Summary](https://github.com/jcanderan/mpdoc/wiki/Summary-Results)
+* [Files](https://github.com/jcanderan/mpdoc/wiki/Files-Results)
 * [Species]()
 * [Proteins]()
 * [Peptides]()
