@@ -35,6 +35,15 @@ Note that example is the name of a project.
 **Usage:** `./run_queue project_name` or `./run_queue project_name job`
 
 **Example:** `./run_queue example` or `./run_queue example 0`
+
+## analyze_results
+
+**Function:** Generates the differentially expressed proteins for a project that is configured to be multiplexed and set to run DEqMS. If this command is run, no differentially expressed proteins will be generated nor included in the results webpage. Non-multiplexed projects are currently not supported.
+
+**Usage:** `./analyze_results project_name`
+
+**Example:** `./analyze_results example`
+
 # Commands included as part of Django:
 
 Django includes many commands. A full list of commands can be obtained by running: _python3 manage.py_. See the Django documentation (_python3 manage.py help subcommand_ for information about most of these commands but we have included information about some more commonly-used ones.
