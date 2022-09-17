@@ -4,6 +4,8 @@ The PSMs webpage includes PSM results for the project.
 
 Filters at the top allow one to filter by a filename within the project or the Profile, Proteome results (or both).
 
+The "Export TSV" link near the top allows one to download a TSV with the results (may take a while to generate).
+
 Included information:
 * Accession - Uniprot accession the PSM is inferred to belong to with a link to the Uniprot website
 * Sequence - sequence for the PSM
