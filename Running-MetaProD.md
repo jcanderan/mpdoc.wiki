@@ -1,7 +1,7 @@
 This page will include the general process to create a new project, generate a FASTA, run the files, and view the results. More information about specific steps may be available in the [Available Commands](https://github.com/jcanderan/mpdoc/wiki/Available-Commands), [Admin Website](https://github.com/jcanderan/mpdoc/wiki/Admin-Website) or [Results]() documentation pages.
 
 Summary of steps for a project (see below for more details):
-1. Create a project.
+1. Create a project and add and configure the search settings for that project.
 2. update_queue for a project.
 3. run_queue for a project (profile step).
 4. update_queue again.
